@@ -1,0 +1,2 @@
+fetched_at_utc,file,header_timestamp,feed_age_s,last_modified,etag,bytes_raw,entities_total,trip_updates_total,alerts_total,trip_updates_kept,alerts_kept,stop_time_updates_kept,bytes_kept_xz,static_versions,fetch_seconds,attempts
+2026-12-04T00:01:03Z,rt-2026-12-04/000103Z.pb.xz,1796342444,19,"Fri, 04 Dec 2026 00:00:46 GMT",37ce1b-661c391651b0a,3657243,15310,15044,266,3414,131,43666,329044,2026-11-21T094212Z+2026-11-28T023741Z,2.9,1
