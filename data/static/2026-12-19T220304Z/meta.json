@@ -1,0 +1,19 @@
+{
+  "version": "2026-12-19T220304Z",
+  "last_modified": "Sat, 19 Dec 2026 22:03:04 GMT",
+  "source": "https://download.gtfs.de/germany/free/latest.zip",
+  "bbox": {
+    "lat_min": 48.55,
+    "lat_max": 49.05,
+    "lon_min": 8.8,
+    "lon_max": 9.75
+  },
+  "bbox_stops": 14326,
+  "trips": 75649,
+  "routes": 876,
+  "stops": 18508,
+  "stop_times": 1404040,
+  "stop_times_total_germany": 46730002,
+  "built_at": "2026-12-19T22:12:06Z",
+  "build_seconds": 66.1
+}
