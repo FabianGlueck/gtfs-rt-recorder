@@ -1,2 +1,3 @@
 fetched_at_utc,file,header_timestamp,feed_age_s,last_modified,etag,bytes_raw,entities_total,trip_updates_total,alerts_total,trip_updates_kept,alerts_kept,stop_time_updates_kept,bytes_kept_xz,static_versions,fetch_seconds,attempts
 2027-01-01T00:00:56Z,rt-2027-01-01/000056Z.pb.xz,1798761646,10,"Fri, 01 Jan 2027 00:00:46 GMT",372fbf-663f6d500e523,3616703,15740,15522,218,3731,123,47674,317960,2026-12-19T220304Z+2026-12-26T022209Z,1.5,1
+2027-01-01T00:10:44Z,rt-2027-01-01/001044Z.pb.xz,1798762216,28,"Fri, 01 Jan 2027 00:10:17 GMT",368542-663f6f6fb63fc,3573058,15368,15148,220,3628,121,46882,310876,2026-12-19T220304Z+2026-12-26T022209Z,2.0,1
